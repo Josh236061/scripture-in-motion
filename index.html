@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101018">
+  <meta name="description" content="Original Bible-inspired films by Dr. Josh ‘JT’ Thomas.">
+  <title>Scripture in Motion · Dr. Josh ‘JT’ Thomas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">✧</span> Scripture in Motion</a>
+    <nav aria-label="Main"><a href="#screening">Screening</a><a href="#collection">Collection</a></nav>
+  </header>
+  <main id="main">
+    <section class="screening wrap" id="screening" aria-labelledby="film-title">
+      <div class="intro">
+        <p class="eyebrow" id="scripture">Mark 4:35–41</p>
+        <h1 id="film-title">Peace,<br> Be Still</h1>
+        <p class="lede" id="description">A small boat crosses the Sea of Galilee. The wind rises, Jesus speaks, and the water is quiet again.</p>
+        <button type="button" class="watch" id="watch"><span class="triangle" aria-hidden="true"></span> Watch film</button>
+        <dl class="facts">
+          <div><dt>Runtime</dt><dd id="runtime">0:24</dd></div>
+          <div><dt>Format</dt><dd id="format">Cinematic short</dd></div>
+        </dl>
+      </div>
+      <figure class="screen">
+        <div class="player-shell">
+          <video id="player" controls playsinline preload="none" poster="media/peace-be-still-poster.webp"
+                 width="1280" height="720" aria-label="Peace, Be Still film">
+            <source src="media/Peace-Be-Still.mp4" type="video/mp4">
+            <a href="media/Peace-Be-Still.mp4">Open the demo video</a>
+          </video>
+          <button type="button" class="overlay-play" id="overlay-play" aria-label="Play Peace, Be Still">
+            <span class="triangle" aria-hidden="true"></span>
+          </button>
+        </div>
+        <figcaption><span id="score">Original piano and strings score</span><span class="signature">Dr. Josh ‘JT’ Thomas</span></figcaption>
+        <p role="status" id="status"></p>
+      </figure>
+    </section>
+    <section class="collection wrap" id="collection" aria-labelledby="collection-title">
+      <div class="collection-heading"><h2 id="collection-title">The Collection</h2><span id="count">1 film</span></div>
+      <ul class="film-grid" id="films">
+        <li><a class="film-card" href="#screening">
+          <img src="media/peace-be-still-poster.webp" width="1280" height="720" alt="" loading="lazy">
+          <span class="card-info"><span class="card-title">Peace, Be Still</span><span>Mark 4:35–41</span></span>
+        </a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">✧</span> Scripture in Motion</a>
+    <small>© <span id="copyright-year">2026</span> Dr. Josh ‘JT’ Thomas</small>
+  </footer>
+</body>
+</html>
