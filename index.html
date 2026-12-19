@@ -19,33 +19,37 @@
   <main id="main">
     <section class="screening wrap" id="screening" aria-labelledby="film-title">
       <div class="intro">
-        <p class="eyebrow" id="scripture">Mark 4:35–41</p>
-        <h1 id="film-title">Peace,<br> Be Still</h1>
-        <p class="lede" id="description">A small boat crosses the Sea of Galilee. The wind rises, Jesus speaks, and the water is quiet again.</p>
+        <p class="eyebrow" id="scripture">Exodus 13:21–22</p>
+        <h1 id="film-title">The Light<br> Ahead</h1>
+        <p class="lede" id="description">The Israelites cross the wilderness, following a pillar of cloud by day and a pillar of fire by night.</p>
         <button type="button" class="watch" id="watch"><span class="triangle" aria-hidden="true"></span> Watch film</button>
         <dl class="facts">
-          <div><dt>Runtime</dt><dd id="runtime">0:24</dd></div>
-          <div><dt>Format</dt><dd id="format">Cinematic short</dd></div>
+          <div><dt>Runtime</dt><dd id="runtime">0:22</dd></div>
+          <div><dt>Format</dt><dd id="format">Cinematic motion photo</dd></div>
         </dl>
       </div>
       <figure class="screen">
         <div class="player-shell">
-          <video id="player" controls playsinline preload="none" poster="media/peace-be-still-poster.webp"
-                 width="1280" height="720" aria-label="Peace, Be Still film">
-            <source src="media/Peace-Be-Still.mp4" type="video/mp4">
-            <a href="media/Peace-Be-Still.mp4">Open the demo video</a>
+          <video id="player" controls playsinline preload="none" poster="media/the-light-ahead-poster.webp"
+                 width="1280" height="720" aria-label="The Light Ahead film">
+            <source src="media/The-Light-Ahead.mp4" type="video/mp4">
+            <a href="media/The-Light-Ahead.mp4">Open the video</a>
           </video>
-          <button type="button" class="overlay-play" id="overlay-play" aria-label="Play Peace, Be Still">
+          <button type="button" class="overlay-play" id="overlay-play" aria-label="Play The Light Ahead">
             <span class="triangle" aria-hidden="true"></span>
           </button>
         </div>
-        <figcaption><span id="score">Original piano and strings score</span><span class="signature">Dr. Josh ‘JT’ Thomas</span></figcaption>
+        <figcaption><span id="score">Original bowed strings and soft bells</span><span class="signature">Dr. Josh ‘JT’ Thomas</span></figcaption>
         <p role="status" id="status"></p>
       </figure>
     </section>
     <section class="collection wrap" id="collection" aria-labelledby="collection-title">
-      <div class="collection-heading"><h2 id="collection-title">The Collection</h2><span id="count">1 film</span></div>
+      <div class="collection-heading"><h2 id="collection-title">The Collection</h2><span id="count">2 films</span></div>
       <ul class="film-grid" id="films">
+        <li><a class="film-card" href="#screening">
+          <img src="media/the-light-ahead-poster.webp" width="1280" height="720" alt="" loading="lazy">
+          <span class="card-info"><span class="card-title">The Light Ahead</span><span>Exodus 13:21–22</span></span>
+        </a></li>
         <li><a class="film-card" href="#screening">
           <img src="media/peace-be-still-poster.webp" width="1280" height="720" alt="" loading="lazy">
           <span class="card-info"><span class="card-title">Peace, Be Still</span><span>Mark 4:35–41</span></span>
