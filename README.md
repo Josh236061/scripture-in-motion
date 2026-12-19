@@ -8,7 +8,7 @@ A film gallery by Dr. Josh ‘JT’ Thomas. The debut, *Peace, Be Still*, follow
 
 Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`. The site needs no build step. To deploy to GitHub Pages, push these files to the repository's default branch. In **Settings → Pages**, select **Deploy from a branch** and choose **main** and **/ (root)**. GitHub shows the site URL after deployment.
 
-For a new release, add its MP4 and WebP poster to `media/` and insert its entry at the top of `catalog.js`. Give it a unique ID, scripture reference, description, runtime, and matching media paths. Test playback, check the signed credit, and confirm the gallery count before pushing.
+For a new release, add its MP4 and WebP poster to `media/` and insert its entry at the top of `catalog.js`. Give it a unique ID, scripture reference, description, runtime, and matching media paths. Update the catalog script’s version in `index.html` to the new film ID so returning viewers load the latest catalog. Test playback, check the signed credit, and confirm the gallery count before pushing.
 
 ## Render the films
 
