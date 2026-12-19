@@ -1,5 +1,18 @@
 const films = [
   {
+    id: "the-road-beneath-the-star",
+    title: "The Road Beneath the Star",
+    titleLines: ["The Road", "Beneath", "the Star"],
+    scripture: "Matthew 2:1–12",
+    description: "The Magi follow a star to Bethlehem, offer their gifts, and return by another road.",
+    runtime: "1:10",
+    format: "Cinematic animation",
+    score: "Original strings, harp, and bells",
+    video: "media/The-Road-Beneath-the-Star.mp4",
+    poster: "media/the-road-beneath-the-star-poster.webp",
+    year: 2026
+  },
+  {
     id: "the-light-ahead",
     title: "The Light Ahead",
     titleLines: ["The Light", "Ahead"],

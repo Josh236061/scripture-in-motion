@@ -4,6 +4,8 @@ A film gallery by Dr. Josh ‘JT’ Thomas. The debut, *Peace, Be Still*, follow
 
 *The Light Ahead* follows the pillar of cloud and fire in Exodus 13:21–22. The desert perspective, day-to-night lighting, travelers, and bowed-string and bell score render from `tools/render_light_ahead.py`.
 
+*The Road Beneath the Star* follows the Magi in Matthew 2:1–12. Six animated scenes, layered camera movement, and an original string, harp, and bell score render from `tools/render_road_beneath_the_star.py`.
+
 ## Preview and publish
 
 Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`. The site needs no build step. To deploy to GitHub Pages, push these files to the repository's default branch. In **Settings → Pages**, select **Deploy from a branch** and choose **main** and **/ (root)**. GitHub shows the site URL after deployment.
@@ -18,6 +20,7 @@ The renderer requires Python 3, NumPy, SciPy, Pillow, and FFmpeg with libx264 an
 python3 -m pip install numpy scipy pillow
 python3 tools/render_film.py
 python3 tools/render_light_ahead.py
+python3 tools/render_road_beneath_the_star.py
 ```
 
 Use `--stills-only --output preview` to check artwork without encoding the film.
