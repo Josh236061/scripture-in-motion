@@ -1,12 +1,26 @@
 const player = document.querySelector("#player");
 const title = document.querySelector("#film-title");
+const screening = document.querySelector("#screening");
 const watch = document.querySelector("#watch");
 const overlay = document.querySelector("#overlay-play");
 const status = document.querySelector("#status");
 const list = document.querySelector("#films");
-let activeFilm = films[0];
+let activeFilm;
+
+function filmAtLocation() {
+  const id = new URL(window.location.href).searchParams.get("film");
+  return films.find(film => film.id === id) || films[0];
+}
+
+function filmUrl(film) {
+  const url = new URL(window.location.href);
+  url.searchParams.set("film", film.id);
+  url.hash = "screening";
+  return url.href;
+}
 
 function selectFilm(film) {
+  if (activeFilm === film) return;
   activeFilm = film;
   for (const field of ["scripture", "description", "runtime", "format", "score"]) {
     document.getElementById(field).textContent = film[field];
@@ -29,14 +43,16 @@ function selectFilm(film) {
 }
 
 async function play() {
+  const film = activeFilm;
   status.textContent = "";
   try {
     await player.play();
-    player.focus({ preventScroll: true });
+    if (activeFilm === film) player.focus({ preventScroll: true });
   } catch {
+    if (activeFilm !== film) return;
     status.textContent = "The film could not start. ";
     const link = document.createElement("a");
-    link.href = activeFilm.video;
+    link.href = film.video;
     link.textContent = "Open the video file";
     status.append(link);
   }
@@ -47,7 +63,7 @@ function cardFor(film) {
   const link = document.createElement("a");
   link.className = "film-card";
   link.dataset.film = film.id;
-  link.href = "#screening";
+  link.href = filmUrl(film);
   const image = document.createElement("img");
   image.src = film.poster;
   image.alt = "";
@@ -59,12 +75,23 @@ function cardFor(film) {
   const name = document.createElement("span");
   name.className = "card-title";
   name.textContent = film.title;
+  const details = document.createElement("span");
+  details.className = "card-details";
   const reference = document.createElement("span");
   reference.textContent = film.scripture;
-  label.append(name, reference);
+  const runtime = document.createElement("span");
+  runtime.textContent = film.runtime;
+  details.append(reference, runtime);
+  label.append(name, details);
   link.append(image, label);
-  link.addEventListener("click", () => {
-    if (activeFilm.id !== film.id) selectFilm(film);
+  link.addEventListener("click", event => {
+    if (event.button || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    const url = filmUrl(film);
+    if (window.location.href !== url) window.history.pushState(null, "", url);
+    selectFilm(film);
+    screening.scrollIntoView();
+    title.focus({ preventScroll: true });
   });
   item.append(link);
   return item;
@@ -73,7 +100,8 @@ function cardFor(film) {
 list.replaceChildren(...films.map(cardFor));
 document.querySelector("#count").textContent = films.length + (films.length === 1 ? " film" : " films");
 document.querySelector("#copyright-year").textContent = Math.max(...films.map(film => film.year));
-selectFilm(activeFilm);
+selectFilm(filmAtLocation());
+window.addEventListener("popstate", () => selectFilm(filmAtLocation()));
 watch.addEventListener("click", play);
 overlay.addEventListener("click", play);
 player.addEventListener("play", () => { overlay.hidden = true; });

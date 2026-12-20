@@ -1,10 +1,14 @@
 # Scripture in Motion
 
-A film gallery by Dr. Josh ‘JT’ Thomas. The debut, *Peace, Be Still*, follows the storm on the Sea of Galilee in Mark 4:35–41. Its landscapes, time-dependent virtual camera and water, lettering, and synthesized score render from `tools/render_film.py`.
+A film gallery by Dr. Josh ‘JT’ Thomas.
 
-*The Light Ahead* follows the pillar of cloud and fire in Exodus 13:21–22. The desert perspective, day-to-night lighting, travelers, and bowed-string and bell score render from `tools/render_light_ahead.py`.
+| Expanded film | Scripture | Editable artwork, sequence, and score |
+| --- | --- | --- |
+| The Road Beneath the Star | Matthew 2:1–12 | [Production files](tools/expanded/the-road-beneath-the-star/) |
+| The Light Ahead | Exodus 13:17–22 | [Production files](tools/expanded/the-light-ahead/) |
+| Peace, Be Still | Mark 4:35–41 | [Production files](tools/expanded/peace-be-still/) |
 
-*The Road Beneath the Star* follows the Magi in Matthew 2:1–12. Six animated scenes, layered camera movement, and an original string, harp, and bell score render from `tools/render_road_beneath_the_star.py`.
+Each film has a direct screening link. Append `?film=<catalog-id>#screening` to the gallery address or open its card in a new tab.
 
 ## Preview and publish
 
@@ -12,7 +16,11 @@ Run `python3 -m http.server 8000` from the repository root and open `http://loca
 
 For a new release, add its MP4 and WebP poster to `media/` and insert its entry at the top of `catalog.js`. Give it a unique ID, scripture reference, description, runtime, and matching media paths. Update the catalog script’s version in `index.html` to the new film ID so returning viewers load the latest catalog. Test playback, check the signed credit, and confirm the gallery count before pushing.
 
-## Render the films
+## Render an expanded edition
+
+Open the corresponding production directory above and follow its README. Each production pairs its sequence and score code with the illustration assets used in the film.
+
+## Render the original shorts
 
 The renderer requires Python 3, NumPy, SciPy, Pillow, and FFmpeg with libx264 and AAC. The default export is a 1280 × 720 video with stereo audio and a WebP cover under `media/`. Z003 supplies the signature when installed, with bundled Caveat as the fallback.
 

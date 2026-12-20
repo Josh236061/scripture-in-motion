@@ -70,6 +70,8 @@ h2 { color: var(--text); font: 400 clamp(2.5rem, 5vw, 4.25rem)/.94 var(--serif);
 .film-card:hover, .film-card[aria-current] { border-color: #a77870; }
 .film-card img { width: 100%; height: auto; display: block; }
 .card-info { display: grid; gap: .22rem; padding: .68rem .65rem .8rem; color: var(--muted); font-size: .76rem; }
+.card-details { display: flex; justify-content: space-between; gap: 1rem; }
+.card-details :last-child { font-variant-numeric: tabular-nums; }
 .card-title { color: var(--text); font: 1.66rem/1 var(--serif); }
 .footer { min-height: 95px; border-top: 1px solid var(--rule); }
 .footer small { color: var(--muted); }
