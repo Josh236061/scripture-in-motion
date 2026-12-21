@@ -1,5 +1,24 @@
 const films = [
   {
+    "id": "twelve-stones",
+    "title": "Twelve Stones",
+    "titleLines": [
+      "Twelve",
+      "Stones"
+    ],
+    "scripture": "Joshua 3–4",
+    "description": "Israel crosses the flooded Jordan on dry ground. At Gilgal, Joshua sets up twelve stones so future generations will remember what the Lord did.",
+    "runtime": "3:28",
+    "format": "Cinematic motion-photo short",
+    "score": "Original bowed strings, plucked strings, and reed flute",
+    "video": "media/Twelve-Stones.mp4",
+    "poster": "media/Twelve-Stones.webp",
+    "year": 2026,
+    "creator": "Dr. Josh ‘JT’ Thomas",
+    "copyright": "© 2026 Dr. Josh ‘JT’ Thomas",
+    "released": "2026-12-21"
+  },
+  {
     "id": "the-road-beneath-the-star",
     "title": "The Road Beneath the Star",
     "titleLines": [

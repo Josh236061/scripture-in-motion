@@ -1,0 +1,252 @@
+[
+  {
+    "image": "17",
+    "seconds": 8,
+    "title": "SCRIPTURE IN MOTION",
+    "caption": "Twelve Stones",
+    "verse": "JOSHUA 3–4",
+    "move": [
+      -0.2,
+      -0.04,
+      0.17,
+      0.22
+    ],
+    "fx": "reeds",
+    "fade": 0.8
+  },
+  {
+    "image": "00",
+    "seconds": 12,
+    "caption": "Israel camped beside the Jordan.\nIt was harvest, and the river had overflowed its banks.",
+    "verse": "JOSHUA 3:1–2, 15",
+    "move": [
+      -0.56,
+      -0.42,
+      0.44,
+      0.28
+    ],
+    "fx": "flood",
+    "fade": 0.6
+  },
+  {
+    "image": "01",
+    "seconds": 12,
+    "caption": "Joshua told the people to prepare themselves.\nTomorrow the Lord would do wonders among them.",
+    "verse": "JOSHUA 3:5",
+    "move": [
+      0.21,
+      -0.53,
+      0.5,
+      -0.17
+    ],
+    "fx": "air",
+    "fade": 0.65
+  },
+  {
+    "image": "02",
+    "seconds": 11,
+    "caption": "The priests lifted the ark of the covenant\nand went ahead of the people.",
+    "verse": "JOSHUA 3:6",
+    "move": [
+      -0.52,
+      0.44,
+      0.29,
+      -0.31
+    ],
+    "fx": "reeds",
+    "fade": 0.45
+  },
+  {
+    "image": "03",
+    "seconds": 12,
+    "caption": "Their feet touched the edge of the Jordan.",
+    "verse": "JOSHUA 3:14–15",
+    "move": [
+      0.61,
+      0.08,
+      -0.3,
+      0.46
+    ],
+    "fx": "edge",
+    "fade": 0.25
+  },
+  {
+    "image": "04",
+    "seconds": 14,
+    "caption": "The water heaped up far upstream at Adam.\nThe flow toward the Salt Sea was cut off.",
+    "verse": "JOSHUA 3:16",
+    "move": [
+      0.18,
+      0.28,
+      -0.2,
+      -0.45
+    ],
+    "fx": "recede",
+    "fade": 1.1
+  },
+  {
+    "image": "16",
+    "seconds": 13,
+    "caption": "Opposite Jericho, Israel crossed over on dry ground.",
+    "verse": "JOSHUA 3:16–17",
+    "move": [
+      -0.48,
+      0.12,
+      0.56,
+      -0.22
+    ],
+    "fx": "dust",
+    "fade": 0.75
+  },
+  {
+    "image": "06",
+    "seconds": 10,
+    "move": [
+      -0.42,
+      -0.3,
+      0.41,
+      0.33
+    ],
+    "fx": "dust",
+    "fade": 0.55
+  },
+  {
+    "image": "07",
+    "seconds": 11,
+    "caption": "The priests stood firm in the riverbed\nuntil the whole nation was across.",
+    "verse": "JOSHUA 3:17",
+    "move": [
+      0.56,
+      0.05,
+      -0.1,
+      -0.34
+    ],
+    "fx": "air",
+    "fade": 0.7
+  },
+  {
+    "image": "08",
+    "seconds": 14,
+    "caption": "At the Lord’s command, Joshua sent twelve men,\none from each tribe, to pick up stones where the priests stood.",
+    "verse": "JOSHUA 4:1–5",
+    "move": [
+      -0.42,
+      0.38,
+      0.32,
+      -0.25
+    ],
+    "fx": "dust",
+    "fade": 0.45
+  },
+  {
+    "image": "09",
+    "seconds": 12,
+    "caption": "Each man carried a stone out on his shoulder.",
+    "verse": "JOSHUA 4:5, 8",
+    "move": [
+      -0.42,
+      0.48,
+      0.42,
+      -0.28
+    ],
+    "fx": "reeds",
+    "fade": 0.55
+  },
+  {
+    "image": "10",
+    "seconds": 12,
+    "caption": "At Joshua’s word, the priests brought the ark\nup out of the Jordan.",
+    "verse": "JOSHUA 4:15–18",
+    "move": [
+      0.46,
+      0.35,
+      -0.32,
+      -0.29
+    ],
+    "fx": "reeds",
+    "fade": 0.3
+  },
+  {
+    "image": "11",
+    "seconds": 13,
+    "caption": "When their feet reached dry land,\nthe Jordan overflowed its banks again.",
+    "verse": "JOSHUA 4:18",
+    "move": [
+      -0.27,
+      -0.48,
+      0.3,
+      0.42
+    ],
+    "fx": "rush",
+    "fade": 1.0
+  },
+  {
+    "image": "12",
+    "seconds": 13,
+    "caption": "At Gilgal, east of Jericho,\nJoshua set up the twelve stones from the Jordan.",
+    "verse": "JOSHUA 4:19–20",
+    "move": [
+      -0.54,
+      0.1,
+      0.47,
+      -0.12
+    ],
+    "fx": "dust",
+    "fade": 0.5
+  },
+  {
+    "image": "19",
+    "seconds": 7,
+    "move": [
+      0.45,
+      0.2,
+      -0.23,
+      -0.22
+    ],
+    "fx": "air",
+    "fade": 0.55
+  },
+  {
+    "image": "13",
+    "seconds": 12,
+    "caption": "When your children ask what these stones mean,\ntell them that Israel crossed the Jordan on dry ground.",
+    "verse": "JOSHUA 4:21–22",
+    "move": [
+      0.54,
+      0.17,
+      -0.36,
+      -0.28
+    ],
+    "fx": "dust",
+    "fade": 1.0
+  },
+  {
+    "image": "14",
+    "seconds": 13,
+    "caption": "The stones would help generations remember\nthe strength of the Lord’s hand.",
+    "verse": "JOSHUA 4:23–24",
+    "move": [
+      0.59,
+      0.42,
+      -0.35,
+      -0.15
+    ],
+    "fx": "reeds",
+    "fade": 1.25
+  },
+  {
+    "image": "15",
+    "seconds": 9,
+    "title": "TWELVE STONES",
+    "caption": "Joshua 3–4",
+    "verse": "© 2026 DR. JOSH ‘JT’ THOMAS",
+    "move": [
+      -0.1,
+      0.32,
+      0.42,
+      -0.19
+    ],
+    "fx": "twilight",
+    "fade": 0
+  }
+]

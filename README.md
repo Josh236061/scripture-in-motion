@@ -2,8 +2,9 @@
 
 A film gallery by Dr. Josh ‘JT’ Thomas.
 
-| Expanded film | Scripture | Editable artwork, sequence, and score |
+| Film | Scripture | Editable artwork, sequence, and score |
 | --- | --- | --- |
+| Twelve Stones | Joshua 3–4 | [Production files](tools/twelve-stones/) |
 | The Road Beneath the Star | Matthew 2:1–12 | [Production files](tools/expanded/the-road-beneath-the-star/) |
 | The Light Ahead | Exodus 13:17–22 | [Production files](tools/expanded/the-light-ahead/) |
 | Peace, Be Still | Mark 4:35–41 | [Production files](tools/expanded/peace-be-still/) |
