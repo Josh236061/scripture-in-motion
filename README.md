@@ -4,6 +4,7 @@ A film gallery by Dr. Josh ‘JT’ Thomas.
 
 | Film | Scripture | Editable artwork, sequence, and score |
 | --- | --- | --- |
+| After the Fire | 1 Kings 19:1–18 | [Production files](tools/after-the-fire/) |
 | Twelve Stones | Joshua 3–4 | [Production files](tools/twelve-stones/) |
 | The Road Beneath the Star | Matthew 2:1–12 | [Production files](tools/expanded/the-road-beneath-the-star/) |
 | The Light Ahead | Exodus 13:17–22 | [Production files](tools/expanded/the-light-ahead/) |

@@ -1,5 +1,24 @@
 const films = [
   {
+    "id": "after-the-fire",
+    "title": "After the Fire",
+    "titleLines": [
+      "After",
+      "the Fire"
+    ],
+    "scripture": "1 Kings 19:1–18",
+    "description": "Elijah flees into the wilderness and journeys to Horeb, where wind, earthquake, and fire give way to a still small voice.",
+    "runtime": "3:35",
+    "format": "Cinematic layered animation",
+    "score": "Original zither, reed flute, and bowed strings",
+    "video": "media/After-the-Fire.mp4",
+    "poster": "media/After-the-Fire.webp",
+    "year": 2026,
+    "creator": "Dr. Josh ‘JT’ Thomas",
+    "copyright": "© 2026 Dr. Josh ‘JT’ Thomas",
+    "released": "2026-12-23"
+  },
+  {
     "id": "twelve-stones",
     "title": "Twelve Stones",
     "titleLines": [
