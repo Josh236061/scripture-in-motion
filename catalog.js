@@ -1,5 +1,24 @@
 const films = [
   {
+    "id": "while-they-kept-watch",
+    "title": "While They Kept Watch",
+    "titleLines": [
+      "While They",
+      "Kept Watch"
+    ],
+    "scripture": "Luke 2:8–20",
+    "description": "Shepherds keeping watch near Bethlehem hear the angel’s news, find the child in the manger, and return praising God.",
+    "runtime": "3:20",
+    "format": "Cinematic animated graphics",
+    "score": "Silent presentation",
+    "video": "media/While-They-Kept-Watch.mp4",
+    "poster": "media/While-They-Kept-Watch.webp",
+    "year": 2026,
+    "creator": "Dr. Josh ‘JT’ Thomas",
+    "copyright": "© 2026 Dr. Josh ‘JT’ Thomas",
+    "released": "2026-12-25"
+  },
+  {
     "id": "after-the-fire",
     "title": "After the Fire",
     "titleLines": [
