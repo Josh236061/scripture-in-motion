@@ -1,5 +1,25 @@
 const films = [
   {
+    "id": "here-is-water",
+    "title": "Here Is Water",
+    "titleLines": [
+      "Here Is",
+      "Water"
+    ],
+    "scripture": "Acts 8:26–40",
+    "description": "Philip joins an Ethiopian official on the road to Gaza, explains Isaiah, and baptizes him when they come to water.",
+    "runtime": "3:22",
+    "format": "3D and painted 2D hybrid short",
+    "score": "Silent presentation",
+    "video": "media/Here-Is-Water.mp4",
+    "poster": "media/Here-Is-Water.webp",
+    "reading": "read/here-is-water.html",
+    "year": 2026,
+    "creator": "Dr. Josh ‘JT’ Thomas",
+    "copyright": "© 2026 Dr. Josh ‘JT’ Thomas",
+    "released": "2026-12-27"
+  },
+  {
     "id": "while-they-kept-watch",
     "title": "While They Kept Watch",
     "titleLines": [
@@ -16,7 +36,8 @@ const films = [
     "year": 2026,
     "creator": "Dr. Josh ‘JT’ Thomas",
     "copyright": "© 2026 Dr. Josh ‘JT’ Thomas",
-    "released": "2026-12-25"
+    "released": "2026-12-25",
+    "reading": "read/while-they-kept-watch.html"
   },
   {
     "id": "after-the-fire",

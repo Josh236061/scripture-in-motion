@@ -90,3 +90,12 @@ h2 { color: var(--text); font: 400 clamp(2.5rem, 5vw, 4.25rem)/.94 var(--serif);
   .footer { align-items: start; flex-direction: column; justify-content: center; gap: .35rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+
+.scene-description { margin: .8rem 0; }
+.scene-description a, .reading a { text-decoration: underline; text-underline-offset: .18em; }
+.reading { max-width: 75ch; padding-block: 2rem 4rem; }
+.reading h1 { margin: .8rem 0; font-size: clamp(2.5rem, 7vw, 4rem); }
+.reading h2 { margin-top: 2rem; font-size: 1.3rem; }
+.reading p { line-height: 1.65; }
+.reading-meta { color: #f2d5a4; }

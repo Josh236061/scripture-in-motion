@@ -5,6 +5,8 @@ const watch = document.querySelector("#watch");
 const overlay = document.querySelector("#overlay-play");
 const status = document.querySelector("#status");
 const list = document.querySelector("#films");
+const sceneDescription = document.querySelector("#scene-description");
+const sceneLink = sceneDescription.querySelector("a");
 let activeFilm;
 
 function filmAtLocation() {
@@ -34,6 +36,15 @@ function selectFilm(film) {
   overlay.setAttribute("aria-label", "Play " + film.title);
   player.poster = film.poster;
   player.src = film.video;
+  sceneDescription.hidden = !film.reading;
+  sceneLink.textContent = film.reading ? "Read the scene-by-scene description for " + film.title : "";
+  if (film.reading) {
+    sceneLink.href = film.reading;
+    player.setAttribute("aria-describedby", sceneDescription.id);
+  } else {
+    sceneLink.removeAttribute("href");
+    player.removeAttribute("aria-describedby");
+  }
   status.textContent = "";
   overlay.hidden = false;
   for (const card of list.querySelectorAll(".film-card")) {
