@@ -1,5 +1,25 @@
 const films = [
   {
+    "id": "at-the-barley-harvest",
+    "title": "At the Barley Harvest",
+    "titleLines": [
+      "At the Barley",
+      "Harvest"
+    ],
+    "scripture": "Ruth 1–2",
+    "description": "Ruth stays with Naomi, gathers barley in Boaz’s field, and brings food home to Bethlehem.",
+    "runtime": "3:28",
+    "format": "Cinematic motion-photo short",
+    "score": "Silent presentation",
+    "video": "media/At-the-Barley-Harvest.mp4",
+    "poster": "media/At-the-Barley-Harvest.webp",
+    "reading": "read/at-the-barley-harvest.html",
+    "year": 2026,
+    "creator": "Dr. Josh ‘JT’ Thomas",
+    "copyright": "© 2026 Dr. Josh ‘JT’ Thomas",
+    "released": "2026-12-29"
+  },
+  {
     "id": "here-is-water",
     "title": "Here Is Water",
     "titleLines": [
