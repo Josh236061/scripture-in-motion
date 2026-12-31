@@ -1,5 +1,26 @@
 const films = [
   {
+    "id": "a-place-at-the-table",
+    "title": "A Place at the Table",
+    "titleLines": [
+      "A Place at",
+      "the Table"
+    ],
+    "scripture": "Matthew 25:35–40",
+    "description": "A woman welcomes a traveler at dusk and shares bread and water, illustrating Jesus’ call to care for others.",
+    "runtime": "0:55",
+    "format": "Animated devotional vignette",
+    "score": "Original instrumental score",
+    "video": "media/A-Place-at-the-Table.mp4",
+    "poster": "media/A-Place-at-the-Table.webp",
+    "reading": "read/a-place-at-the-table.html",
+    "portrait": true,
+    "year": 2026,
+    "creator": "F1nal Hours M1n1stry",
+    "copyright": "© 2026 F1nal Hours M1n1stry",
+    "released": "2026-12-31"
+  },
+  {
     "id": "at-the-barley-harvest",
     "title": "At the Barley Harvest",
     "titleLines": [

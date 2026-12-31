@@ -4,6 +4,7 @@ A film gallery by Dr. Josh ‘JT’ Thomas.
 
 | Film | Scripture | Scene-by-scene description |
 | --- | --- | --- |
+| [A Place at the Table](https://josh236061.github.io/scripture-in-motion/?film=a-place-at-the-table#screening) | Matthew 25:35–40 | [Read the description](https://josh236061.github.io/scripture-in-motion/read/a-place-at-the-table.html) |
 | [At the Barley Harvest](https://josh236061.github.io/scripture-in-motion/?film=at-the-barley-harvest#screening) | Ruth 1–2 | [Read the description](https://josh236061.github.io/scripture-in-motion/read/at-the-barley-harvest.html) |
 | [Here Is Water](https://josh236061.github.io/scripture-in-motion/?film=here-is-water#screening) | Acts 8:26–40 | [Read the description](https://josh236061.github.io/scripture-in-motion/read/here-is-water.html) |
 | [While They Kept Watch](https://josh236061.github.io/scripture-in-motion/?film=while-they-kept-watch#screening) | Luke 2:8–20 | [Read the description](https://josh236061.github.io/scripture-in-motion/read/while-they-kept-watch.html) |

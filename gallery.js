@@ -34,6 +34,10 @@ function selectFilm(film) {
   }
   player.setAttribute("aria-label", film.title + " film");
   overlay.setAttribute("aria-label", "Play " + film.title);
+  player.classList.toggle("portrait", Boolean(film.portrait));
+  player.width = film.portrait ? 1080 : 1280;
+  player.height = film.portrait ? 1920 : 720;
+  document.querySelector("#film-signature").textContent = film.creator || "Dr. Josh ‘JT’ Thomas";
   player.poster = film.poster;
   player.src = film.video;
   sceneDescription.hidden = !film.reading;
@@ -77,6 +81,7 @@ function cardFor(film) {
   link.href = filmUrl(film);
   const image = document.createElement("img");
   image.src = film.poster;
+  if (film.portrait) image.classList.add("portrait-card");
   image.alt = "";
   image.width = 1280;
   image.height = 720;

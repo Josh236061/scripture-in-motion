@@ -54,6 +54,8 @@ h1 { font: 400 clamp(4rem, 7.8vw, 8rem)/.81 var(--serif); letter-spacing: -.045e
 .screen { margin: 0; min-width: 0; }
 .player-shell { position: relative; background: #161323; border: 1px solid #615062; box-shadow: 0 25px 75px #090914b5; }
 video { width: 100%; height: auto; aspect-ratio: 16 / 9; vertical-align: top; }
+video.portrait { display: block; width: min(100%, 430px); aspect-ratio: 9 / 16; margin-inline: auto; }
+.film-card img.portrait-card { object-fit: contain; background: #161323; }
 .overlay-play { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: clamp(3.4rem, 7vw, 5.15rem); aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; border: 1px solid #ffe5cbbf; color: #fff1df; background: #17111a8c; backdrop-filter: blur(8px); }
 .overlay-play:hover { background: #17111ae8; }
 .overlay-play[hidden] { display: none; }
